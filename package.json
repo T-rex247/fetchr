@@ -1,0 +1,31 @@
+{
+  "name": "fetchr",
+  "version": "1.0.0",
+  "description": "> **OWS Hackathon Challenge #05**: *Spend limits and allowances per agent session*",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/T-rex247/fetchr.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/T-rex247/fetchr/issues"
+  },
+  "homepage": "https://github.com/T-rex247/fetchr#readme",
+  "dependencies": {
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4",
+    "@x402/core": "^2.9.0",
+    "@x402/evm": "^2.9.0",
+    "@x402/fetch": "^2.9.0",
+    "bs58": "^6.0.0",
+    "tweetnacl": "^1.0.3",
+    "viem": "^2.47.6"
+  }
+}

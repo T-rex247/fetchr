@@ -1,0 +1,23 @@
+# Environment
+.env
+*.env.local
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+*.swp
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Build
+dist/
+build/
